@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nyoros.com/sitemap.xml
